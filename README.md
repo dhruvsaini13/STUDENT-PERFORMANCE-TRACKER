@@ -40,9 +40,8 @@ A regression project that predicts a student's **math score** based on their rea
 **Reading score** and **writing score** turned out to be the strongest predictors of math score — students who perform well in one subject tend to perform well across the board, which the model picks up on strongly through these correlated features. Demographic factors like test preparation course completion and parental education level showed a smaller, but still noticeable, positive effect.
 
 ## 🚀 How to Run
-1. Open `Student_Performance_Tracker.ipynb` in Google Colab
-2. Upload your `kaggle.json` API key when prompted
-3. Run all cells sequentially
+1. pip install requirements.txt
+2. streamlit run app.py
 
 ## 📷 Visualizations Included
 - Distribution of math, reading, and writing scores
